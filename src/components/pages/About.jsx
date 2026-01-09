@@ -10,7 +10,7 @@ const About = () => {
           <section className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
             <div>
               <img
-                src="/images/gallery/pic11.jpeg"
+                src="/images/about-pic.jpeg"
                 alt="Barista au travail"
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
@@ -18,7 +18,7 @@ const About = () => {
             <div className="flex flex-col justify-center">
               <h2 className="text-3xl font-semibold mb-4 text-amber-800">Notre Histoire</h2>
               <p className="text-gray-700 mb-4">
-                Fondé en 2020, Le Rivage Palace est né de la volonté de créer un lieu convivial à Harhoura,
+                Fondé en 2020, Cafe Ayoub est né de la volonté de créer un lieu convivial à Harhoura,
                  combinant qualité de service, confort et emplacement privilégié entre Rabat et l’océan Atlantique.
               </p>
               <p className="text-gray-700 mb-4">
@@ -84,7 +84,7 @@ const About = () => {
           <section className="mt-12 bg-white p-8 rounded-lg shadow-lg">
             <h2 className="text-3xl font-semibold mb-6 text-amber-900 text-center">Notre Concept</h2>
             <p className="text-gray-700 text-center max-w-3xl mx-auto">
-              Le Rivage Palace Délice est bien plus qu'un simple café. C'est un lieu de rencontre, de travail et de détente. 
+              Cafe Ayoub Délice est bien plus qu'un simple café. C'est un lieu de rencontre, de travail et de détente. 
               Nous avons créé un espace confortable où chacun peut profiter d'un moment de qualité, que ce soit 
               pour un café rapide le matin, un déjeuner tranquille ou une session de travail productive. 
               Notre concept repose sur trois piliers : excellence du produit, service attentionné et ambiance 
