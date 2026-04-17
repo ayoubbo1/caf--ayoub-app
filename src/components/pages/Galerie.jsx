@@ -88,7 +88,7 @@ const Galerie = () => {
           </p>
           <div className="flex gap-4 justify-center">
             <a
-              href="#"
+              href="https://www.instagram.com/lerivagepalace?igsh=MXI4MXltOWMzNW5ycQ=="
               className="bg-amber-600 hover:bg-amber-700 text-white px-6 py-2 rounded-lg transition"
             >
               Instagram
